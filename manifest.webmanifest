@@ -1,0 +1,11 @@
+{
+  "name": "Paper Garden",
+  "short_name": "Paper Garden",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6ecd2",
+  "theme_color": "#8fb58a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
